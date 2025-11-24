@@ -1,0 +1,4 @@
+pyinstaller
+jaraco.text
+jaraco.classes
+jaraco.context
